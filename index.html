@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shubham Verse - User Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <h1>Shubham Verse</h1>
+        </header>
+
+        <!-- Login Section -->
+        <section id="login-section" class="active-section">
+            <div class="login-card">
+                <h2>Welcome Back</h2>
+                <form id="login-form">
+                    <div class="form-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" placeholder="Enter username" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="Enter password" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Login</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Dashboard / Form Section -->
+        <section id="dashboard-section" class="hidden-section">
+            <div class="dashboard-header">
+                <h2>User Registration Form</h2>
+                <button id="logout-btn" class="btn-secondary">Logout</button>
+            </div>
+
+            <form id="user-form">
+                <div class="form-grid">
+                    <!-- 20 Fields -->
+                    <div class="form-group"><label>Full Name</label><input type="text" name="field1" required></div>
+                    <div class="form-group"><label>Email Address</label><input type="email" name="field2" required></div>
+                    <div class="form-group"><label>Phone Number</label><input type="tel" name="field3" required></div>
+                    <div class="form-group"><label>Date of Birth</label><input type="date" name="field4" required></div>
+                    <div class="form-group"><label>Address Line 1</label><input type="text" name="field5"></div>
+                    <div class="form-group"><label>Address Line 2</label><input type="text" name="field6"></div>
+                    <div class="form-group"><label>City</label><input type="text" name="field7"></div>
+                    <div class="form-group"><label>State</label><input type="text" name="field8"></div>
+                    <div class="form-group"><label>Zip Code</label><input type="text" name="field9"></div>
+                    <div class="form-group"><label>Country</label><input type="text" name="field10"></div>
+                    
+                    <div class="form-group"><label>Nationality</label><input type="text" name="field11"></div>
+                    <div class="form-group"><label>Occupation</label><input type="text" name="field12"></div>
+                    <div class="form-group"><label>Company Name</label><input type="text" name="field13"></div>
+                    <div class="form-group"><label>Designation</label><input type="text" name="field14"></div>
+                    <div class="form-group"><label>Years of Exp</label><input type="number" name="field15"></div>
+                    <div class="form-group"><label>Education</label><input type="text" name="field16"></div>
+                    <div class="form-group"><label>University</label><input type="text" name="field17"></div>
+                    <div class="form-group"><label>Marital Status</label><select name="field18"><option>Single</option><option>Married</option></select></div>
+                    <div class="form-group"><label>Emergency Contact</label><input type="text" name="field19"></div>
+                    <div class="form-group"><label>Comments</label><textarea name="field20"></textarea></div>
+                </div>
+
+                <div class="file-uploads">
+                    <div class="form-group">
+                        <label>Passport Size Photo</label>
+                        <input type="file" id="passport-photo" accept="image/*" required>
+                        <div id="photo-preview"></div>
+                    </div>
+                    <div class="form-group">
+                        <label>Attachment (PDF/Doc)</label>
+                        <input type="file" id="attachment" accept=".pdf,.doc,.docx">
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" id="save-local-btn" class="btn-primary">Save to Local Storage</button>
+                    <button type="button" id="generate-pdf-btn" class="btn-accent">Generate PDF</button>
+                </div>
+            </form>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
